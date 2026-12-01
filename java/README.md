@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted Xiaohongshu API. It exposes 4 endpoints covering public explore feeds, note details, comments, and search suggestions. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=xiaohongshu-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=xiaohongshu-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=xiaohongshu-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=xiaohongshu-java-pricing)
+
 ## Install
 
 ```xml
